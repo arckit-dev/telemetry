@@ -6,7 +6,7 @@ Structured observability toolkit with pluggable transports.
 [![npm downloads](https://img.shields.io/npm/dm/@arckit/observability)](https://www.npmjs.com/package/@arckit/observability)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@arckit/observability)](https://bundlephobia.com/package/@arckit/observability)
 [![codecov](https://codecov.io/gh/arckit-dev/observability/graph/badge.svg)](https://codecov.io/gh/arckit-dev/observability)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 ## Table of Contents
 
