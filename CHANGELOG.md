@@ -1,3 +1,9 @@
+## [1.5.1](https://github.com/arckit-dev/telemetry/compare/v1.5.0...v1.5.1) (2026-12-17)
+
+### Bug Fixes
+
+* **build:** restore the root type declarations ([2dc2099](https://github.com/arckit-dev/telemetry/commit/2dc2099c77d2d506bf2e441aa859f2d6742662c3))
+
 # [1.5.0](https://github.com/arckit-dev/telemetry/compare/v1.4.0...v1.5.0) (2026-06-16)
 
 
